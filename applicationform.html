@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEO Appointment Form</title>
+    <link rel="stylesheet" href="applicationform.css">
+</head>
+<body>
+
+    <div class="nav">
+        <button onclick="window.location.href='applicationform.html'">Application Form</button>
+        <button onclick="window.location.href='adminform.html'">Admin Pannel</button> 
+    </div>
+
+    <div class="container">
+        <h2>CEO Appointment Form</h2>
+
+        <label>Name : </label>
+        <input type="text" id="name1" placeholder="Visitor Name"><br><br>
+
+        <label>Address : </label>
+        <textarea id="address" placeholder="Address"></textarea><br><br>
+
+        <label>Mobile Number : </label>
+        <input type="text" id="phone" placeholder="10 Digit Mibile Number"><br><br>
+
+        <label>Reason : </label>
+        <textarea  id="reason" placeholder="Reason to Meet CEO"></textarea> <br><br>
+
+        <label>Meeting Type : </label>
+        <select id="meetingType">
+            <option value="">Select</option>
+            <option> Virtual </option>
+            <option>In-Person</option>
+        </select><br><br>
+
+        <label>Select Date</label>
+        <input type="date" id="date" onchange="loadSlots()"><br><br>
+
+        <label>Select Time Slot</label>
+        <select id="timeSlot">
+            <option value="">Select Slot</option>
+        </select><br><br>
+
+        <button class="submit" onclick="submitForm()">Submit Application</button>
+    </div>
+
+    <script src="applicationform.js"></script>
+</body>
+</html>

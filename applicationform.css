@@ -1,0 +1,67 @@
+body{
+    background:linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    margin: 0px;
+    font-family:'Segoe UI',Arial;
+}
+
+.nav{
+    background:#ffffff;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.nav button{
+    background: linear-gradient(90deg, #1a237e, #3949ab);
+    color: #ffffff;
+    border: none;
+    padding: 8px 22px;
+    margin: 0 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.container{
+    width: 460px;
+    margin: 35px auto;
+    background:#ffffff;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+h2{
+    text-align: center;
+    color: #1a237e;
+}
+input, textarea, select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #aaaaaa;
+}
+.submit{
+    width: 100%;
+    background:linear-gradient(90deg, #2e7d32, #66bb6a);
+    color: white;
+    font-size: 16px;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+/* 
+.submit{
+    width:100%;
+    background:linear-gradient(90deg,#2e7d32,#66bb6a);
+    color:white;
+    font-size:16px;
+    margin-top:15px;
+    padding:10px;
+    border-radius:30px;
+    border:none;
+    cursor:pointer;
+} */

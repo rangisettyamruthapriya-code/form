@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',Arial;
+    background:linear-gradient(135deg,#2c3e50,#4ca1af);
+    min-height:100vh;
+}
+
+
+.nav{
+    background:#ffffff;
+    padding:12px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+.nav button{
+    background:linear-gradient(90deg,#1a237e,#3949ab);
+    color:#ffffff;
+    border:none;
+    padding:8px 22px;
+    margin:0 10px;
+    border-radius:25px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+
+table{
+    width:95%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:#ffffff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+th{
+    background:#1a237e;
+    color:white;
+    padding:12px;
+}
+td{
+    padding:10px;
+    text-align:center;
+}
+
+
+button{
+    padding:6px 10px;
+    border:none;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+    margin:2px;
+}
+.approve{background:#2e7d32}
+.reject{background:#c62828}
+.edit{background:#0277bd}
+.delete{background:#6a1b9a}
+
+.approved{color:#2e7d32;font-weight:bold}
+.rejected{color:#c62828;font-weight:bold}
+.pending{color:orange;font-weight:bold}
