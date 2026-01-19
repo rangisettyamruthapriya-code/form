@@ -16,35 +16,72 @@
 
     <h2 style="color:white;text-align:center;">Admin Appointment Panel</h2>
 
+
+    <div class="search-wrapper">
+        <div class="searchbar">
+            <span class="search-icon" id="searchIcon"></span>
+
+            <input type="text" id="searchInput" placeholder="Search appointments..." onkeyup="handleSearch()">
+
+            <button id="clearbutton" onclick="clearSearch()">Clear</button>
+        </div>
+    </div>
+
     <table>
-        <tr>
-            <th>Name</th>
-            <th>Phone</th>
-            <th>Meeting</th>
-            <th>Date</th>
-            <th>Time</th>
-            <th>Status</th>
-            <th>Action</th>
-        </tr>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Meeting</th>
+                <th>Reason</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
         <tbody id="data"></tbody>
     </table>
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <h3>Edit Appointment</h3>
+
+            <label>Name</label>
+            <input type="text" id="editName" disabled>
+
+            <label>Email</label>
+            <input type="email" id="editEmail" disabled>
+
+            <label>Phone</label>
+            <input type="text" id="editPhone" disabled>
+        
+            <label>Reason</label>
+            <input type="text" id="editReason" disabled>
+            
+
+            <label>Date</label>
+            <input type="date" id="editDate">
+
+            <label>Time Slot</label>
+            <select id="editTime"></select>
+
+            <label>Status</label>
+            <select id="editStatus">
+                <option value="Pending">Pending</option>
+                <option value="Approved">Approved</option>
+                <option value="Rejected">Rejected</option>
+            </select>
+
+            <div class="modal-actions">
+                <button class="approve" onclick="saveEdit()">Save</button>
+                <button class="reject" onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
 
     <script src="adminform.js"></script>
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
